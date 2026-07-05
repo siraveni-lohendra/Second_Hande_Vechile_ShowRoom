@@ -1,0 +1,148 @@
+/*==================================================
+  DESIGN TOKENS & GLOBAL STYLES
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --secondary: #0f172a;
+    --success: #16a34a;
+    --danger: #dc2626;
+    --warning: #facc15;
+    --white: #ffffff;
+    --light: #f8fafc;
+    --gray: #64748b;
+    --dark: #0f172a;
+    --border: rgba(226, 232, 240, 0.75);
+    --shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+    --radius: 18px;
+    --transition: 0.35s ease;
+    /* Theme text colors (light mode defaults). Dark mode overrides these in darkmode.css */
+    --text: #0f172a;
+    --text-light: #64748b;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8fafc;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select {
+    border: none;
+    outline: none;
+    font-family: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-title h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    /* Use theme-aware text color so headings are visible in dark and light modes */
+    color: var(--text);
+}
+
+.section-title p {
+    color: var(--text-light);
+    margin-top: 10px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    background: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.btn-outline-light {
+    border: 2px solid var(--white);
+    color: var(--white);
+}
+
+.btn-outline-light:hover {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* Improve text visibility when highlighted or marked */
+::selection {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+::-moz-selection {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+mark {
+    background: var(--primary);
+    color: #ffffff;
+    padding: 0 6px;
+    border-radius: 6px;
+}

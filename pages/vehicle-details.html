@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="../assets/css/darkmode.css">
+
+    <link rel="stylesheet" href="../assets/css/modal.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Vehicle Details | SecondHandVehicle</title>
+
+    <link rel="stylesheet" href="../assets/css/toast.css">
+    
+    <link rel="stylesheet"
+          href="../assets/css/vehicle-details.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="../index.html" class="logo">
+
+        <i class="fa-solid fa-car"></i>
+
+        SecondHandVehicle
+
+    </a>
+
+    <a href="my-vehicles.html" class="back-btn">
+
+        <i class="fa-solid fa-arrow-left"></i>
+
+        Back
+
+    </a>
+
+</header>
+
+<main class="container">
+
+    <div class="vehicle-card">
+
+        <div class="image-section">
+
+            <img id="vehicleImage"
+                 src=""
+                 alt="Vehicle">
+
+        </div>
+
+        <div class="details-section">
+
+            <h1 id="vehicleTitle"></h1>
+
+            <h2 id="vehiclePrice"></h2>
+
+            <div class="status" id="vehicleStatus"></div>
+
+            <div class="specifications">
+
+                <div><i class="fa-solid fa-calendar"></i> <span id="vehicleYear"></span></div>
+
+                <div><i class="fa-solid fa-gas-pump"></i> <span id="vehicleFuel"></span></div>
+
+                <div><i class="fa-solid fa-gears"></i> <span id="vehicleTransmission"></span></div>
+
+                <div><i class="fa-solid fa-road"></i> <span id="vehicleKm"></span></div>
+
+                <div><i class="fa-solid fa-location-dot"></i> <span id="vehicleLocation"></span></div>
+
+            </div>
+
+            <div class="description">
+
+                <h3>Description</h3>
+
+                <p id="vehicleDescription"></p>
+
+            </div>
+
+            <div class="seller">
+
+                <h3>Seller Information</h3>
+
+                <p><strong>Name:</strong> <span id="sellerName"></span></p>
+
+            </div>
+
+            <div class="buttons">
+
+                <button id="wishlistBtn">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    Add to Wishlist
+
+                </button>
+
+                <button id="shareBtn">
+
+                    <i class="fa-solid fa-share"></i>
+
+                    Share
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</main>
+
+<script src="../assets/js/vehicle-details.js"></script>
+
+<script src="../assets/js/toast.js"></script>
+
+<script src="../assets/js/darkmode.js"></script>
+
+<script src="../assets/js/modal.js"></script>
+
+</body>
+
+</html>

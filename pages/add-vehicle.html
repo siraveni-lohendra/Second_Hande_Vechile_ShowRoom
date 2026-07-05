@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="../assets/css/darkmode.css">
+
+    <link rel="stylesheet" href="../assets/css/modal.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Add Vehicle</title>
+
+<link rel="stylesheet"
+href="../assets/css/add-vehicle.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<link rel="stylesheet" href="../assets/css/toast.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card">
+
+<h1>
+
+<i class="fa-solid fa-car"></i>
+
+Add Vehicle
+
+</h1>
+
+<form id="vehicleForm">
+
+<div class="grid">
+
+<div>
+
+<label>Brand</label>
+
+<input
+type="text"
+id="brand"
+required>
+
+</div>
+
+<div>
+
+<label>Model</label>
+
+<input
+type="text"
+id="model"
+required>
+
+</div>
+
+<div>
+
+<label>Year</label>
+
+<input
+type="number"
+id="year"
+required>
+
+</div>
+
+<div>
+
+<label>Price</label>
+
+<input
+type="number"
+id="price"
+required>
+
+</div>
+
+<div>
+
+<label>Fuel</label>
+
+<select id="fuel">
+
+<option>Petrol</option>
+
+<option>Diesel</option>
+
+<option>Electric</option>
+
+<option>CNG</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>Transmission</label>
+
+<select id="transmission">
+
+<option>Manual</option>
+
+<option>Automatic</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label>KM Driven</label>
+
+<input
+type="number"
+id="km"
+required>
+
+</div>
+
+<div>
+
+<label>Location</label>
+
+<input
+type="text"
+id="location"
+required>
+
+</div>
+
+<div class="full">
+
+<label>Description</label>
+
+<textarea
+id="description"
+rows="5"></textarea>
+
+</div>
+
+<div class="full">
+
+<label>Vehicle Image</label>
+
+<input
+type="file"
+id="image"
+accept="image/*">
+
+</div>
+
+</div>
+
+<button
+type="submit">
+
+Publish Vehicle
+
+</button>
+
+<p id="message"></p>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="../assets/js/add-vehicle.js"></script>
+
+
+<script src="../assets/js/toast.js"></script>
+
+<script src="../assets/js/darkmode.js"></script>
+
+<script src="../assets/js/modal.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <link rel="stylesheet" href="../assets/css/darkmode.css">
+
+    <link rel="stylesheet" href="../assets/css/modal.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Marketplace | SecondHandVehicle</title>
+
+<link rel="stylesheet" href="../assets/css/toast.css">
+
+<link rel="stylesheet"
+href="../assets/css/marketplace.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+
+<i class="fa-solid fa-car"></i>
+
+SecondHandVehicle
+
+</div>
+
+<nav>
+
+<a href="../index.html">Home</a>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="my-vehicles.html">My Vehicles</a>
+
+<a href="add-vehicle.html" class="sell-btn">
+
+Sell Vehicle
+
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>
+
+Find Your Dream Vehicle
+
+</h1>
+
+<p>
+
+Buy & Sell Second-Hand Vehicles Easily
+
+</p>
+
+</section>
+
+<section class="filters">
+
+    <section class="filters">
+
+<input type="text" id="searchBox" placeholder="Search Brand, Model or Location">
+
+<select id="brandFilter">
+    <option value="">All Brands</option>
+</select>
+
+<select id="fuelFilter">
+    <option value="">Fuel Type</option>
+    <option>Petrol</option>
+    <option>Diesel</option>
+    <option>Electric</option>
+    <option>CNG</option>
+</select>
+
+<select id="transmissionFilter">
+    <option value="">Transmission</option>
+    <option>Manual</option>
+    <option>Automatic</option>
+</select>
+
+<input type="number" id="minPrice" placeholder="Min Price">
+
+<input type="number" id="maxPrice" placeholder="Max Price">
+
+<select id="yearFilter">
+    <option value="">Year</option>
+</select>
+
+<select id="sortPrice">
+    <option value="">Sort Price</option>
+    <option value="low">Low to High</option>
+    <option value="high">High to Low</option>
+</select>
+
+</section>
+
+<input
+type="text"
+id="searchBox"
+placeholder="Search Brand, Model or Location">
+
+<select id="fuelFilter">
+
+<option value="">All Fuel Types</option>
+
+<option>Petrol</option>
+
+<option>Diesel</option>
+
+<option>Electric</option>
+
+<option>CNG</option>
+
+</select>
+
+<select id="sortPrice">
+
+<option value="">Sort Price</option>
+
+<option value="low">Low to High</option>
+
+<option value="high">High to Low</option>
+
+</select>
+
+</section>
+
+<section
+id="marketplaceContainer"
+class="vehicle-grid">
+
+</section>
+
+<script src="../assets/js/marketplace.js"></script>
+
+<script src="../assets/js/toast.js"></script>
+
+<script src="../assets/js/darkmode.js"></script>
+
+<script src="../assets/js/modal.js"></script>
+</body>
+
+</html>

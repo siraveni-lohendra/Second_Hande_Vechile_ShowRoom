@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SecondHandVehicle | Buy & Sell Vehicles</title>
+
+    <meta name="description"
+        content="Buy and Sell Second-Hand Cars, Bikes, Scooters and Commercial Vehicles safely.">
+
+    <meta name="keywords"
+        content="cars,bikes,scooters,used vehicles,second hand vehicles,vehicle marketplace">
+
+    <meta name="author"
+        content="SecondHandVehicle">
+
+     <link rel="stylesheet" href="assets/css/darkmode.css">   
+
+    <link rel="stylesheet" href="assets/css/modal.css">
+
+    <link rel="stylesheet" href="assets/css/toast.css">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="logo">
+
+            <img src="assets/images/logo-icon.jpg" alt="Logo" class="logo-img">
+
+            <span>SecondHandVehicle</span>
+
+        </a>
+
+        <ul class="nav-links">
+
+            <li><a class="active" href="#">Home</a></li>
+
+            <li><a href="#">Buy</a></li>
+
+            <li><a href="#">Sell</a></li>
+
+            <li><a href="#">About</a></li>
+
+            <li><a href="#">Contact</a></li>
+
+        </ul>
+
+        <div class="nav-actions">
+
+            <a href="pages/login.html" class="btn btn-outline">
+
+                Login
+
+            </a>
+
+            <a href="pages/register.html" class="btn btn-primary">
+
+                Register
+
+            </a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+
+<section class="hero">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content container">
+
+        <h1>
+
+            Buy & Sell Second-Hand Vehicles
+
+        </h1>
+
+        <p>
+
+            Discover verified cars, bikes, scooters, trucks and commercial
+            vehicles from trusted sellers across India.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#featured" class="btn btn-primary">
+
+                Browse Vehicles
+
+            </a>
+
+            <a href="#" class="btn btn-outline-light">
+
+                Sell Vehicle
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="trust">
+    <img src="assets/images/trust-section.jpg" alt="Trust section">
+</section>
+
+<!-- =========================
+      SEARCH SECTION
+========================= -->
+
+<section class="search-section">
+
+    <div class="container">
+
+        <div class="search-box">
+
+            <div class="search-item">
+
+                <label>
+
+                    Category
+
+                </label>
+
+                <select id="category">
+
+                    <option value="">All Vehicles</option>
+
+                    <option>Car</option>
+
+                    <option>Bike</option>
+
+                    <option>Scooter</option>
+
+                    <option>Truck</option>
+
+                </select>
+
+            </div>
+
+            <div class="search-item">
+
+                <label>
+
+                    Brand
+
+                </label>
+
+                <input
+                    type="text"
+                    id="brand"
+                    placeholder="Search Brand">
+
+            </div>
+
+            <div class="search-item">
+
+                <label>
+
+                    Location
+
+                </label>
+
+                <input
+                    type="text"
+                    id="location"
+                    placeholder="City">
+
+            </div>
+
+            <div class="search-item">
+
+                <label>
+
+                    Max Price
+
+                </label>
+
+                <input
+                    type="number"
+                    id="price"
+                    placeholder="₹">
+
+            </div>
+
+            <button
+                id="searchBtn"
+                class="btn btn-primary">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Search
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     CATEGORIES
+========================================== -->
+
+<section class="categories">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Browse by Category</h2>
+
+            <p>Choose your preferred vehicle category.</p>
+
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="assets/images/car-category.jpg" alt="Cars">
+                <h3>Cars</h3>
+                <p>250+ Listings</p>
+            </div>
+
+            <div class="category-card">
+                <img src="assets/images/bike-category.jpg" alt="Bike">
+                <h3>Bikes</h3>
+                <p>180+ Listings</p>
+            </div>
+
+            <div class="category-card">
+                <img src="assets/images/scooter-category.jpg" alt="Scooter">
+                <h3>Scooters</h3>
+                <p>95+ Listings</p>
+            </div>
+
+            <div class="category-card">
+                <img src="assets/images/truck-category.jpg" alt="Truck">
+                <h3>Commercial</h3>
+                <p>70+ Listings</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FEATURED VEHICLES
+========================================== -->
+
+<section id="featured" class="featured">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Featured Vehicles</h2>
+
+            <p>Verified vehicles from trusted sellers.</p>
+
+        </div>
+
+        <div id="featuredVehicles" class="vehicle-grid">
+
+            <!-- Dynamic Cards Generated by script.js -->
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     LATEST VEHICLES
+========================================== -->
+
+<section class="latest">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Latest Vehicles</h2>
+
+            <p>Recently added listings.</p>
+
+        </div>
+
+        <div id="latestVehicles" class="vehicle-grid">
+
+            <!-- Dynamic Cards -->
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     WHY CHOOSE US
+========================================== -->
+
+<section class="why-us">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Why Choose SecondHandVehicle?</h2>
+
+        </div>
+
+        <div class="features-grid">
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>Verified Listings</h3>
+
+                <p>
+
+                    Every listing is verified before appearing
+                    on the marketplace.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <h3>Safe Transactions</h3>
+
+                <p>
+
+                    Contact sellers directly with confidence.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-indian-rupee-sign"></i>
+
+                <h3>Best Prices</h3>
+
+                <p>
+
+                    Compare thousands of listings and choose
+                    the best deal.
+
+                </p>
+
+            </div>
+
+            <div class="feature-card">
+
+                <i class="fa-solid fa-headset"></i>
+
+                <h3>24×7 Support</h3>
+
+                <p>
+
+                    Dedicated customer assistance whenever
+                    you need help.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     STATISTICS
+========================================== -->
+
+<section class="stats">
+
+    <div class="container">
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <h2>2500+</h2>
+
+                <p>Vehicles Listed</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>1200+</h2>
+
+                <p>Happy Buyers</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>500+</h2>
+
+                <p>Trusted Sellers</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2>80+</h2>
+
+                <p>Cities Covered</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================
+     TESTIMONIALS
+========================================== -->
+
+<section class="testimonials">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>What Our Users Say</h2>
+
+            <p>Trusted by thousands of buyers and sellers.</p>
+
+        </div>
+
+        <div class="testimonial-grid">
+
+            <div class="testimonial-card">
+
+                <img src="assets/images/testimonial-1.jpg"
+                     alt="Customer">
+
+                <h3>Rahul Sharma</h3>
+
+                <span>Buyer</span>
+
+                <p>
+
+                    I found my dream car within two days.
+                    The process was smooth and secure.
+
+                </p>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <img src="assets/images/testimonial-2.jpg"
+                     alt="Customer">
+
+                <h3>Anjali Reddy</h3>
+
+                <span>Seller</span>
+
+                <p>
+
+                    Selling my bike was incredibly easy.
+                    I connected with genuine buyers quickly.
+
+                </p>
+
+            </div>
+
+            <div class="testimonial-card">
+
+                <img src="assets/images/testimonial-3.jpg"
+                     alt="Customer">
+
+                <h3>Vikram Patel</h3>
+
+                <span>Dealer</span>
+
+                <p>
+
+                    A clean interface, quick listings,
+                    and excellent support.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     NEWSLETTER
+========================================== -->
+
+<section class="newsletter">
+
+    <div class="container newsletter-content">
+
+        <div>
+
+            <h2>Stay Updated</h2>
+
+            <p>
+
+                Subscribe to receive the latest vehicle
+                listings and marketplace updates.
+
+            </p>
+
+        </div>
+
+        <form id="newsletterForm">
+
+            <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Enter your email"
+                    required>
+
+            <button
+                    type="submit"
+                    class="btn btn-primary">
+
+                Subscribe
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+
+<!-- ==========================================
+     FOOTER
+========================================== -->
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <h3>
+
+                <i class="fa-solid fa-car-side"></i>
+
+                SecondHandVehicle
+
+            </h3>
+
+            <p>
+
+                India's trusted marketplace for buying
+                and selling second-hand vehicles.
+
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <ul>
+
+                <li><a href="#">Home</a></li>
+
+                <li><a href="#">Buy</a></li>
+
+                <li><a href="#">Sell</a></li>
+
+                <li><a href="#">About</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Support</h4>
+
+            <ul>
+
+                <li><a href="#">Help Center</a></li>
+
+                <li><a href="#">Privacy Policy</a></li>
+
+                <li><a href="#">Terms & Conditions</a></li>
+
+                <li><a href="#">Contact Us</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Follow Us</h4>
+
+            <div class="social-links">
+
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+                <a href="#"><i class="fab fa-instagram"></i></a>
+
+                <a href="#"><i class="fab fa-x-twitter"></i></a>
+
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+                <a href="#"><i class="fab fa-youtube"></i></a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        <p>
+
+            © 2026 SecondHandVehicle.
+            All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
+
+<script src="assets/js/script.js"></script>
+
+
+<script src="assets/js/toast.js"></script>
+
+<script src="assets/js/darkmode.js"></script>
+
+<script src="assets/js/modal.js"></script>
+
+</body>
+
+</html>

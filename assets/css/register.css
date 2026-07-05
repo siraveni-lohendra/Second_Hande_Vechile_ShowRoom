@@ -1,0 +1,241 @@
+/*==========================================
+    REGISTER PAGE
+===========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg, #071109, #040803);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/*=========================
+    MAIN CONTAINER
+=========================*/
+
+.register-container{
+    width:95%;
+    max-width:1250px;
+    min-height:760px;
+    background: rgba(7, 17, 9, 0.92);
+    border-radius:20px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    box-shadow:0 15px 40px rgba(0,0,0,.28);
+    border:1px solid rgba(126,217,122,0.16);
+}
+
+/*=========================
+    LEFT PANEL
+=========================*/
+
+.register-left{
+    position:relative;
+    background:url("../images/register-bg.jpg") center center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    /* Replace the green overlay with a neutral dark overlay for readability */
+    background: rgba(15, 23, 42, 0.65);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    color:#fff;
+    width:80%;
+}
+
+.content h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.content p{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.content ul{
+    list-style:none;
+}
+
+.content li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-bottom:18px;
+    font-size:1rem;
+}
+
+.content i{
+    color:#FFD700;
+}
+
+/*=========================
+    RIGHT PANEL
+=========================*/
+
+.register-right{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+}
+
+form{
+    width:100%;
+    max-width:450px;
+}
+
+.logo{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    color: var(--primary);
+    font-size:1.7rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+form h2{
+    text-align:center;
+    margin-bottom:10px;
+    font-size:2rem;
+}
+
+form p{
+    text-align:center;
+    color:#64748b;
+    margin-bottom:30px;
+}
+
+/*=========================
+    INPUTS
+=========================*/
+
+.input-group{
+    margin-bottom:20px;
+}
+
+.input-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#1e293b;
+}
+
+.input-group input{
+    width:100%;
+    padding:15px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    transition:.3s;
+    font-size:15px;
+}
+
+.input-group input:focus{
+    border-color: var(--primary);
+    box-shadow:0 0 8px rgba(126,217,122,.25);
+}
+
+/*=========================
+    BUTTON
+=========================*/
+
+.register-btn{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background: var(--primary);
+    color:#fff;
+    font-size:1rem;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.register-btn:hover{
+    background: var(--primary-dark);
+    transform:translateY(-3px);
+}
+
+/*=========================
+    MESSAGE
+=========================*/
+
+#registerMessage{
+    margin-top:20px;
+    min-height:25px;
+    text-align:center;
+    font-weight:600;
+}
+
+/*=========================
+    LOGIN LINK
+=========================*/
+
+.login-link{
+    margin-top:30px;
+    text-align:center;
+}
+
+.login-link a{
+    text-decoration:none;
+    color:#2563eb;
+    font-weight:600;
+}
+
+.login-link a:hover{
+    text-decoration:underline;
+}
+
+/*=========================
+    RESPONSIVE
+=========================*/
+
+@media(max-width:992px){
+
+    .register-container{
+        grid-template-columns:1fr;
+    }
+
+    .register-left{
+        display:none;
+    }
+
+    .register-right{
+        padding:40px 25px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .content h1{
+        font-size:2rem;
+    }
+
+    form h2{
+        font-size:1.8rem;
+    }
+
+}

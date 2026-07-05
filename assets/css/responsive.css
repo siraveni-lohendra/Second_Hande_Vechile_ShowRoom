@@ -1,0 +1,67 @@
+/*==================================================
+  RESPONSIVE DESIGN
+==================================================*/
+
+@media (max-width: 1100px) {
+    .hero-content h1 {
+        font-size: 3.2rem;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .newsletter-content {
+        text-align: center;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto;
+        padding: 160px 0 120px;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .vehicle-actions {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .search-box {
+        padding: 20px;
+    }
+
+    .newsletter input {
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}

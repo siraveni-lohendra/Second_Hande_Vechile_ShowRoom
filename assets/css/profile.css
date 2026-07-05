@@ -1,0 +1,218 @@
+/*==================================================
+                PROFILE PAGE
+==================================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+:root{
+    --primary:#7dd3fc;
+    --primary-dark:#4ade80;
+    --success:#16a34a;
+    --danger:#ef4444;
+    --white:#f8fafc;
+    --bg:linear-gradient(180deg, #071109, #040803);
+    --text:#f8fafc;
+    --muted:rgba(247,255,239,0.75);
+    --border:rgba(126,217,122,0.18);
+    --shadow:0 10px 30px rgba(0,0,0,.25);
+    --radius:18px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#040803;
+    color:var(--text);
+}
+
+/*=========================
+        HEADER
+=========================*/
+
+.header{
+    background: rgba(5, 10, 6, 0.95);
+    color:#fff;
+    padding:18px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    font-size:1.6rem;
+    font-weight:700;
+}
+
+.logo i{
+    margin-right:10px;
+}
+
+nav{
+    display:flex;
+    gap:18px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+/*=========================
+        CONTAINER
+=========================*/
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:45px auto;
+}
+
+/*=========================
+        CARD
+=========================*/
+
+.profile-card{
+    background: rgba(7, 17, 9, 0.92);
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:40px;
+    border:1px solid var(--border);
+}
+
+.profile-card h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/*=========================
+        IMAGE
+=========================*/
+
+.image-section{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.image-section img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid var(--primary);
+    margin-bottom:18px;
+}
+
+.image-section input{
+    width:260px;
+}
+
+/*=========================
+        FORM GRID
+=========================*/
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.grid div{
+    display:flex;
+    flex-direction:column;
+}
+
+.grid label{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.grid input{
+    padding:14px;
+    border:1px solid rgba(255,255,255,0.12);
+    border-radius:10px;
+    font-size:15px;
+    transition:.3s;
+    background: rgba(255,255,255,0.06);
+    color: var(--white);
+}
+
+.grid input:focus{
+    outline:none;
+    border-color:var(--primary);
+    box-shadow:0 0 8px rgba(126,217,122,0.2);
+}
+
+/*=========================
+        BUTTON
+=========================*/
+
+button{
+    width:100%;
+    margin-top:30px;
+    border:none;
+    background:var(--primary);
+    color:#fff;
+    padding:15px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:var(--primary-dark);
+}
+
+#message{
+    text-align:center;
+    margin-top:20px;
+    font-weight:600;
+    color:var(--success);
+}
+
+/*=========================
+        RESPONSIVE
+=========================*/
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .profile-card{
+        padding:25px;
+    }
+
+    .image-section img{
+        width:130px;
+        height:130px;
+    }
+
+}
